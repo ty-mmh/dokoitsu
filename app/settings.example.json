@@ -1,0 +1,69 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 7860,
+    "poll_interval_ms": 3000,
+    "max_history": 200
+  },
+  "llm": {
+    "api_url": "http://127.0.0.1:8080/v1/chat/completions",
+    "model_name": "local-model",
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_tokens": 256,
+    "timeout_sec": 180
+  },
+  "memory": {
+    "max_recent_messages": 8,
+    "max_memories": 20,
+    "new_score": 0.6,
+    "reinforce": 0.35,
+    "decay": 0.05,
+    "min_score": 0.15,
+    "reconnect_min_score": 0.8,
+    "reconnect_min_elapsed_sec": 1800,
+    "extraction_temperature": 0.2,
+    "extraction_max_tokens": 200
+  },
+  "self_talk": {
+    "enabled": true,
+    "generation_temperature": 0.85,
+    "generation_top_p": 0.95,
+    "idle_min_sec": 600,
+    "idle_max_sec": 1800,
+    "retry_min_sec": 420,
+    "retry_max_sec": 1200,
+    "trigger_prob": 0.35,
+    "check_interval_sec": 10,
+    "max_tokens": 120
+  },
+  "response": {
+    "brief_max_tokens": 128,
+    "expand_max_tokens": 320
+  },
+  "tts": {
+    "enabled": false,
+    "base_url": "http://127.0.0.1:10101",
+    "style_id": 0,
+    "timeout_sec": 180,
+    "base_speed": 1.0,
+    "base_volume": 1.0,
+    "base_pitch": 0.0,
+    "base_intonation": 1.0,
+    "min_chunk_chars": 40
+  },
+  "ui": {
+    "avatar_candidates": [
+      "avatar.png",
+      "avatar.jpg",
+      "avatar.jpeg",
+      "avatar.webp"
+    ]
+  },
+  "state": {
+    "enabled": true,
+    "recent_window_sec": 1800,
+    "open_recent_count": 8,
+    "quiet_idle_sec": 1800
+  }
+}

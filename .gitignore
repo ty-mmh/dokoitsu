@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+
+# 実行時データ
+app/data/chatlogs/
+app/data/memories.json
+app/data/lived_background.json
+
+# デバッグ用一時ファイル
+app/_debug_*
+
+# ローカル設定・メモ
+app/settings.json
+play.txt
+
+# Claude Code
+.claude/
+
+# etc
+app/avatar.png
+docs/*
+settings.json
+app/test_*
